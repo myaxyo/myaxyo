@@ -28,7 +28,6 @@ My background includes a Master's degree in Informatics / Data Science from **Ak
 | --- | --- |
 | **[Rechly](https://rechly.de)** · [Web source](https://github.com/myaxyo/rechly_web) · [Desktop source](https://github.com/myaxyo/rechly_desktop) | Free, open-source invoicing tools for freelancers and small businesses, including an offline-first desktop edition with optional local AI features. |
 | **[Ayol](https://ayolapp.uz)** | A women's wellness mobile app built with React Native and Expo, designed with a focus on accessibility and everyday usefulness. |
-| **[Namozim](https://namozim.uz)** · [Source](https://github.com/myaxyo/namozim-landing) | A multilingual prayer-times platform with local calendars, location-aware calculations, and a focus on web performance. |
 | **[German Legal QA](https://github.com/myaxyo/german-legal-qa)** | An experimental German-law question-answering system exploring retrieval-augmented generation, fine-tuning, and source-based responses. |
 
 ### Tools I work with
